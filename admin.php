@@ -90,7 +90,7 @@ include ('config/config.php');
 
 
                 <!-- Begin Page Content -->
-                <div class="container-fluid">
+                <div class="container">
 
                     <!-- Page Heading -->
                     <div class="d-sm-flex align-items-center justify-content-between mb-4">
@@ -112,7 +112,7 @@ include ('config/config.php');
                                             $query = mysqli_query($koneksi, "SELECT COUNT(id_zakat) as Jumlah FROM tbl_zakat");
 
                                             $row = mysqli_fetch_assoc($query);
-                                            echo $row['Jumlah'] . " Manusia";
+                                            echo $row['Jumlah'] . " Jiwa";
                                             ?></div>
                                         </div>
                                         <div class="col-auto">

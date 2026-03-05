@@ -96,7 +96,7 @@ include ('config/config.php');
                     <?php $query = mysqli_query($koneksi, "SELECT COUNT(id_zakat) AS jumlah_zakat FROM tbl_zakat");
                     $jumlah = mysqli_fetch_assoc($query);
                     
-                    echo $jumlah['jumlah_zakat'] . " Manusia";
+                    echo $jumlah['jumlah_zakat'] . " Jiwa";
                     ?>  
                   </span>
                   <span class="stat-title">Yang Sudah Berzakat</span>
@@ -221,6 +221,8 @@ include ('config/config.php');
                             </div>
                         </div>
                     </div></div>
+
+                    <footer class="m-5">Copyright Muhammad Anugrah Ashri X-3 RPL </footer>
 <!-- END TABLE -->
 
   <!-- Scroll Top -->
